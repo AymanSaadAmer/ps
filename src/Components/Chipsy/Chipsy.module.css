@@ -1,0 +1,46 @@
+.Chipsy {
+}
+.Chipsy5 {
+  width: 270px;
+  height: 300px;
+  position: relative;
+  border-radius: 10px;
+  background-image: url("../../assets/Chipsy5.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.Chipsy10 {
+  width: 270px;
+  height: 300px;
+  position: relative;
+  border-radius: 10px;
+  background-image: url("../../assets/Chipsy10.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.Chipsy15 {
+  width: 270px;
+  height: 300px;
+  position: relative;
+  border-radius: 10px;
+  background-image: url("../../assets/Chipsy15.jpg");
+  background-size:contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.Chipsy20 {
+  width: 270px;
+  height: 300px;
+  position: relative;
+  border-radius: 10px;
+  background-image: url("../../assets/Chipsy20.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}

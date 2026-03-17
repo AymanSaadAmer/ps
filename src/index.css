@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.active{
+  font-weight: 900;
+  padding-bottom: 2px;
+  border-bottom: rgba(18, 92, 18, 0.979) 3px solid;}
